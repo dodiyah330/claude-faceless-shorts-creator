@@ -55,8 +55,6 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-import utils.transport
-import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = "https://queue.fal.run"
 STORAGE_INITIATE = "https://rest.fal.ai/storage/upload/initiate?storage_type=fal-cdn-v3"
